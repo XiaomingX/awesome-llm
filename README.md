@@ -162,6 +162,7 @@
 ### 推理网关 (Inference Gateways)
 * **[Inference Gateway](https://github.com/inference-gateway/inference-gateway)** - 企业级 AI 网关，统一管理 OpenAI/Ollama/Anthropic 等接口，支持 MCP 协议。
 * **[LiteLLM](https://github.com/BerriAI/litellm)** - **最流行代理**。用统一的 OpenAI 格式调用 100+ 种 LLM API，支持负载均衡和成本追踪。
+* **[ai-panel](https://github.com/ai-dashboad/ai-panel)** - 开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT 协议），兼容 OpenAI 与 Anthropic 并可跨协议转换，支持多上游密钥池与自动故障转移、RPM/TPM 限流，以及按模型、分组、客户倍率的预付费计费。
 * **[llm-d](https://github.com/llm-d/llm-d)** - Kubernetes 原生的分布式推理栈，集成了 vLLM 和网关。
 * **[Open WebUI](https://github.com/open-webui/open-webui)** - 功能最强大的本地 Web 界面，自带 RAG 和多模型管理。
 * **[BentoML](https://github.com/bentoml/BentoML)** - 将模型打包为生产级微服务的统一框架。
