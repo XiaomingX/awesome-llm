@@ -118,6 +118,7 @@
 ### 语音 (Audio)
 * **[SpeechBrain](https://github.com/speechbrain/speechbrain)** - PyTorch 语音工具包，支持 wav2vec 2.0/Whisper 等大规模自监督预训练。
 * **[S3PRL](https://github.com/s3prl/s3prl)** - 专注于自监督学习 (SSL) 的预训练框架，支持 HuBERT/TERA 等 Upstream 模型。
+* **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### 视频 (Video)
 * **[VideoMAE](https://github.com/MCG-NJU/VideoMAE)** - (V1/V2) 视频版 MAE，通过高掩码率自监督学习高效视频表示 (Kinetics-400 SOTA)。
