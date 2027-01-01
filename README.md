@@ -162,6 +162,7 @@
 ### 推理网关 (Inference Gateways)
 * **[Inference Gateway](https://github.com/inference-gateway/inference-gateway)** - 企业级 AI 网关，统一管理 OpenAI/Ollama/Anthropic 等接口，支持 MCP 协议。
 * **[LiteLLM](https://github.com/BerriAI/litellm)** - **最流行代理**。用统一的 OpenAI 格式调用 100+ 种 LLM API，支持负载均衡和成本追踪。
+* **[Veselo AI](https://github.com/KOLAYDER69/veselo-ai)** - 统一多模态 AI API 网关（聚合 40 家提供商的 304 个实时模型：LLM、视频、图像、TTS、音乐、STT、向量与重排），兼容 OpenAI/Anthropic 协议，内置 OAuth 2.1 远程 MCP 服务与 MIT 开源 SDK。
 * **[llm-d](https://github.com/llm-d/llm-d)** - Kubernetes 原生的分布式推理栈，集成了 vLLM 和网关。
 * **[Open WebUI](https://github.com/open-webui/open-webui)** - 功能最强大的本地 Web 界面，自带 RAG 和多模型管理。
 * **[BentoML](https://github.com/bentoml/BentoML)** - 将模型打包为生产级微服务的统一框架。
